@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="Mohamad Kalaoun, software engineer at CERN in Geneva"/>
 
-I write full-stack software and the code that gets sensor data from the field onto a screen, like the pipeline below. Day job at CERN. Evenings and weekends go to building with AI agents, mostly tools that turn a script into a finished video.
+I write full-stack software and the code that gets sensor data from the field onto a screen, like the pipeline below. Day job at CERN. Evenings and weekends go to building with AI agents.
 
 ### `~/architecture`
 
